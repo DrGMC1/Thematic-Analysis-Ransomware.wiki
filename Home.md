@@ -1,0 +1,12 @@
+Welcome to the Thematic-Analysis-Ransomware wiki!
+[Word Frequency Query Results -  Extend of PHI compromise- Deep of data vulnerability.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580701/Word.Frequency.Query.Results.-.Extend.of.PHI.compromise-.Deep.of.data.vulnerability.xlsx)
+[Word Frequency Query Results - Response and Notification Protocols.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580702/Word.Frequency.Query.Results.-.Response.and.Notification.Protocols.xlsx)
+[Word Frequency Query Results- Forensic.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580703/Word.Frequency.Query.Results-.Forensic.xlsx)
+[Word Frequency Query Results- Investigation, oversight, and Compliance.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580704/Word.Frequency.Query.Results-.Investigation.oversight.and.Compliance.xlsx)
+[Word Frequency Query Results Scale and Impact of Ransomware- The numbers speak.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580705/Word.Frequency.Query.Results.Scale.and.Impact.of.Ransomware-.The.numbers.speak.xlsx)
+[Word Frequency Query Results- Scale and Impact of Ransomware.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580706/Word.Frequency.Query.Results-.Scale.and.Impact.of.Ransomware.xlsx)
+[Word Frequency Query Results.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580707/Word.Frequency.Query.Results.xlsx)
+[Word Frequency Query Results-Implementation of Safeguards.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580708/Word.Frequency.Query.Results-Implementation.of.Safeguards.xlsx)
+[Word Frequency Query Results-Investigation, oversight, and Compliance.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580709/Word.Frequency.Query.Results-Investigation.oversight.and.Compliance.xlsx)
+[Word Frequency Query Results-Third-Party Involvement Factor.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580710/Word.Frequency.Query.Results-Third-Party.Involvement.Factor.xlsx)
+[Word Frequency Query Results-Victim Support and Services.xlsx](https://github.com/DrGMC1/Thematic-Analysis-Ransomware/files/14580711/Word.Frequency.Query.Results-Victim.Support.and.Services.xlsx)
